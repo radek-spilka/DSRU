@@ -55,26 +55,25 @@ Váš cíl? Dostat se do zablokované části lodi, kde se nachází hlavní ř�
 | `1` `2` `3` | použití předmětu z inventáře |
 | `Esc` | pauza a menu (uložit / načíst hru) |
 
+## 🖥️ Ukázka ze hry
+Hra využívá barevnou ASCII grafiku. Na obrazovce vidíte objevenou část stanice, každý modul má 7×7 znaků a moduly na sebe navazují přes hatche. Nahoře je počet zbývajících poruch a energie drona, dole inventář.
+
+<p align="center">
+  <img src="screenshots/hra.png" alt="Ukázka hry DSRU – objevené moduly stanice, radiace, předměty a dron" width="800">
+</p>
+
 ## 🗺️ Legenda
 | Symbol | Význam |
 |---|---|
-| `D` | dron (vy) |
-| `H` | hatch – přechod do dalšího modulu |
-| `!` | porucha, kterou je potřeba opravit |
-| `R` | únik radiace |
-| `E` | nepřátelský bezpečnostní bot |
-
-## 🖥️ ASCII vizualizace
-Hra využívá přehlednou barevnou ASCII grafiku, která zobrazuje detail aktuálního modulu a propojení s objevenými sousedními moduly.
-
-Příklad vygenerovaného modulu (laboratoř, kde `!` značí poruchu a `D` pozici drona):
-```text
-+-----+-----+--H--+
-|     |     |     |
-|        D     !  |
-|     |     |     |
-+--H--+-----+-----+
-```
+| `D` (fialové) | dron – to jste vy |
+| `H` | hatch do ještě neprozkoumaného modulu |
+| `L` (červené) | zamčený hatch, odemkne ho dekódovací čip |
+| `?` (žluté) | finální modul s hlavním počítačem |
+| `!` (červené) | porucha, kterou je potřeba opravit součástkou |
+| `R` a `~` | modul zamořený radiací |
+| `E` (červené) | nepřátelský bezpečnostní bot |
+| `B` / `C` / `D` (zelené) | předměty: baterie / součástka / dekódovací čip |
+| `#` a <code>&#124;</code> | vnější a vnitřní stěny modulů |
 
 ## 🧩 Návrhové vzory
 | Vzor | Kde ve hře | Třídy |
